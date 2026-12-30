@@ -91,7 +91,7 @@ GitHub: @shivam4605
 I'm **Shivam Kolekar**, a final-year Computer Engineering student focused on building thoughtful, scalable and reliable mobile and web applications.
 
 - **Mobile:** Flutter, Dart, state management, native Android development.
-- **Web:** Flutter Web and a growing foundation in JavaScript and Node.js.
+- **Web:** Flutter Web and a growing foundation in JavaScript and React.js.
 - **Engineering:** Clean architecture, REST APIs, responsive interfaces and performance.
 - **Cloud:** Firebase, Docker, GitHub Actions and AWS deployment.
 
@@ -99,16 +99,16 @@ Currently deepening my knowledge of Flutter internals, Kotlin, Jetpack Compose a
 
 ## Technology stack
 
-<img src="./assets/tech-stack.png" width="100%" alt="Mobile: Flutter, Dart, Kotlin and Android. Web and backend: JavaScript, Node.js, FastAPI and Spring Boot. Data and cloud: Firebase, MySQL, SQLite and AWS. Engineering: Git and GitHub, Docker, CI/CD and Postman." />
+<img src="./assets/tech-stack.png" width="100%" alt="Mobile: Flutter, Dart, Kotlin and Android. Web and backend: JavaScript, React.js, Firebase and Spring Boot. Data and cloud: Hive, MySQL, SQLite, Local Database and AWS. Engineering: Git and GitHub, Docker, CI/CD and Postman." />
 
 | Area | Focus |
 | :--- | :--- |
 | Mobile | Riverpod, BLoC/Cubit, Provider, GetX, animations |
-| Web | Flutter Web, JavaScript, Node.js |
-| Backend | FastAPI, Java, Spring Boot, REST APIs |
+| Web | Flutter Web, JavaScript, React.js |
+| Backend | Firebase, Java, Spring Boot, REST APIs |
 | Architecture | SOLID, repository pattern, clean architecture |
 | Tools | Android Studio, VS Code, Postman, Figma |
-| Learning | Native Android, Jetpack Compose, modern JavaScript and Node.js |
+| Learning | Native Android, Jetpack Compose, modern JavaScript and React.js |
 
 ## Featured work
 
