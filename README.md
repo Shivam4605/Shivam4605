@@ -1,4 +1,4 @@
-<div align="center">
+<!-- <div align="center">
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:2563EB,100:06B6D4&height=220&section=header&text=Shivam%20Kolekar&fontSize=48&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Mobile%20%26%20Web%20Developer&descAlignY=60&descSize=20" />
   <a href="https://github.com/shivam4605">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Building+Mobile+%26+Web+Experiences;Flutter+%7C+Dart+%7C+Kotlin;Clean+Architecture+%26+Scalable+Applications;Always+Learning.+Always+Building." alt="Developer introduction" />
@@ -77,4 +77,95 @@ GitHub: @shivam4605
 <div align="center">
   <h3>Build with purpose. Learn continuously. Engineer for impact.</h3>
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:2563EB,100:06B6D4&height=100&section=footer" alt="Footer" />
+</div> -->
+<div align="center">
+
+<img src="./assets/hero.png" width="100%" alt="Shivam Kolekar — Mobile and Web Developer. Flutter, Android, Web and Backend." />
+
+[GitHub](https://github.com/shivam4605) · [LinkedIn](https://www.linkedin.com/in/shivam-kolekar-b210172ba/) · [Email](mailto:shivamkolekar8@gmail.com)
+
+</div>
+
+## About
+
+I'm **Shivam Kolekar**, a final-year Computer Engineering student focused on building thoughtful, scalable and reliable mobile and web applications.
+
+- **Mobile:** Flutter, Dart, state management, native Android development.
+- **Web:** Flutter Web and a growing foundation in JavaScript and Node.js.
+- **Engineering:** Clean architecture, REST APIs, responsive interfaces and performance.
+- **Cloud:** Firebase, Docker, GitHub Actions and AWS deployment.
+
+Currently deepening my knowledge of Flutter internals, Kotlin, Jetpack Compose and modern web development.
+
+## Technology stack
+
+<img src="./assets/tech-stack.png" width="100%" alt="Mobile: Flutter, Dart, Kotlin and Android. Web and backend: JavaScript, Node.js, FastAPI and Spring Boot. Data and cloud: Firebase, MySQL, SQLite and AWS. Engineering: Git and GitHub, Docker, CI/CD and Postman." />
+
+| Area | Focus |
+| :--- | :--- |
+| Mobile | Riverpod, BLoC/Cubit, Provider, GetX, animations |
+| Web | Flutter Web, JavaScript, Node.js |
+| Backend | FastAPI, Java, Spring Boot, REST APIs |
+| Architecture | SOLID, repository pattern, clean architecture |
+| Tools | Android Studio, VS Code, Postman, Figma |
+| Learning | Native Android, Jetpack Compose, modern JavaScript and Node.js |
+
+## Featured work
+
+### Civic Issues Reporting Application
+
+<img src="./assets/civic-project.png" width="560" alt="Illustrative map-based civic issue reporting interface" />
+
+A location-aware mobile application for reporting public infrastructure issues, attaching photos and helping connect citizens with relevant authorities.
+
+`Flutter` · `Dart` · `Firebase` · `Google Maps API`
+
+### Flutter + FastAPI Task Management
+
+<img src="./assets/task-project.png" width="560" alt="Illustrative task management board" />
+
+A cross-platform task management app with REST API integration, CRUD operations, responsive UI and persistent task storage.
+
+`Flutter` · `FastAPI` · `REST API` · `SQLite`
+
+### Spring Boot — Automated Cloud Deployment
+
+<img src="./assets/devops-project.png" width="560" alt="GitHub to CI/CD to Docker to AWS EC2 deployment workflow" />
+
+A containerized Spring Boot backend with a CI/CD pipeline that automatically builds and publishes Docker images for deployment to AWS EC2.
+
+`Java` · `Spring Boot` · `Docker` · `GitHub Actions` · `AWS EC2`
+
+<sub>Project graphics are custom illustrations, not actual application screenshots.</sub>
+
+[Explore my repositories →](https://github.com/shivam4605?tab=repositories)
+
+## Currently learning
+
+- Advanced Flutter internals and performance optimization
+- Native Android with Kotlin and Jetpack Compose
+- JavaScript, Node.js and modern web development
+- Production architecture, automated testing and system design
+- Cloud infrastructure, Kubernetes and Terraform
+
+## GitHub activity
+
+[Repositories](https://github.com/shivam4605?tab=repositories) · [Contributions](https://github.com/shivam4605#year-list-container) · [Stars](https://github.com/shivam4605?tab=stars)
+
+## 2027 roadmap
+
+- [ ] Build production-ready mobile and web applications.
+- [ ] Master advanced Flutter and native Android concepts.
+- [ ] Strengthen backend engineering and system design.
+- [ ] Improve testing, CI/CD and cloud infrastructure skills.
+- [ ] Contribute to open-source projects.
+
+---
+
+<div align="center">
+
+**Build with purpose. Learn continuously. Engineer for impact.**
+
+[LinkedIn](https://www.linkedin.com/in/shivam-kolekar-b210172ba/) · [GitHub](https://github.com/shivam4605) · [Email](mailto:shivamkolekar8@gmail.com)
+
 </div>
